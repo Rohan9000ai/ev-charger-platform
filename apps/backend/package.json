@@ -1,0 +1,12 @@
+{
+  "name": "@chargyaar/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:shared": "node check-shared.js"
+  },
+  "dependencies": {
+    "@chargyaar/shared": "workspace:*"
+  }
+}
