@@ -1,3 +1,9 @@
 packages:
   - "apps/*"
   - "packages/*"
+
+# Packages allowed to run their install scripts
+allowBuilds:
+  "@prisma/engines": true
+  prisma: true
+  esbuild: true

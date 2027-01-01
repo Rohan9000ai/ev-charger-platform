@@ -26,4 +26,4 @@ coverage/
 # Editor and OS
 .vscode/
 .idea/
-.DS_Store
+.DS_Storeapps/backend/src/generated/

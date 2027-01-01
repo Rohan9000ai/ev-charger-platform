@@ -4,9 +4,29 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check:shared": "node check-shared.js"
+    "dev": "tsx watch --env-file-if-exists=../../.env src/server.ts",
+    "build": "prisma generate && tsc",
+    "start": "node --env-file-if-exists=../../.env dist/server.js",
+    "test": "pnpm run build && node --env-file-if-exists=../../.env --test dist/app.test.js"
   },
   "dependencies": {
-    "@chargyaar/shared": "workspace:*"
+    "@chargyaar/shared": "workspace:*",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "express": "^5.2.0",
+    "express-rate-limit": "^8.0.0",
+    "helmet": "^8.0.0",
+    "ioredis": "^5.8.0",
+    "pino": "^10.0.0",
+    "pino-http": "^11.0.0",
+    "rate-limit-redis": "^4.2.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "prisma": "^7.10.1",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
   }
 }
